@@ -1,5 +1,4 @@
 # Environment Configuration
-.env
 
 # Dependency directory
 node_modules
@@ -25,3 +24,4 @@ extensions/*/build
 
 # Node library SQLite database
 web/database.sqlite
+config.bat
